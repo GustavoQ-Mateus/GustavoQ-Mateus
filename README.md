@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/a-hero-cel-dark.svg">
   <source media="(max-width: 600px)" srcset="img/a-hero-cel-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="img/a-hero-dark.svg">
-  <img src="img/a-hero-light.svg" width="840" alt="Gustavo Queiroz Mateus, desenvolvedor full stack. Python, C# e TypeScript, com AWS e agentes de IA. 3.595 contribuições no GitHub em 2026.">
+  <img src="img/a-hero-light.svg" width="840" alt="Gustavo Queiroz Mateus, desenvolvedor full stack. Python, C# e TypeScript, com AWS e agentes de IA. 3.598 contribuições no GitHub em 2026.">
 </picture>
 
 ## Sobre mim
@@ -28,13 +28,13 @@ I'm pursuing a degree in Systems Analysis and Development at UNIFOR and I'm open
 
 ## Projetos
 
-<a href="https://github.com/GustavoQ-Mateus/neural-delta"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="img/giro-parado-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="img/giro-parado-light.webp"><source media="(prefers-color-scheme: dark)" srcset="img/giro-dark.webp"><img src="img/giro-light.webp" width="764" alt="Neural Delta, simulador de Fórmula 1 com física real. O carro gira em 360 graus com as linhas de ar da simulação."></picture></a>
+<a href="https://github.com/GustavoQ-Mateus/neural-delta"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/giro-cel-dark.svg"><source media="(max-width: 600px)" srcset="img/giro-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="img/giro-dark.svg"><img src="img/giro-light.svg" width="764" alt="Neural Delta, simulador de Fórmula 1 com física real. O carro gira em 360 graus com as linhas de ar da simulação."></picture></a>
 
 <a href="https://github.com/GustavoQ-Mateus/wcam"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-wcam-dark.svg"><img src="img/card-wcam-light.svg" width="380" alt="WCam, o celular vira webcam sem fio no Windows"></picture></a>
 <a href="https://github.com/GustavoQ-Mateus/prdal-careers-infra"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-prdal-dark.svg"><img src="img/card-prdal-light.svg" width="380" alt="PRDAL Careers, currículo direcionado para cada vaga com IA"></picture></a>
 <a href="https://github.com/GustavoQ-Mateus/Liquida"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-pagamentos-dark.svg"><img src="img/card-pagamentos-light.svg" width="380" alt="Liquida e BankCore, transferências e liquidação de pagamentos"></picture></a>
 <a href="https://github.com/GustavoQ-Mateus/autoseguro-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-agentes-dark.svg"><img src="img/card-agentes-light.svg" width="380" alt="Agentes de IA, atendimento e respostas com base própria"></picture></a>
-<a href="https://github.com/GustavoQ-Mateus/argos"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-argos-dark.svg"><img src="img/card-argos-light.svg" width="380" alt="Argos, busca de veículos entre câmeras, em construção"></picture></a>
+<a href="https://github.com/GustavoQ-Mateus/argos"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-argos-dark.svg"><img src="img/card-argos-light.svg" width="380" alt="Argos, busca de veículos em vídeo a partir de uma frase, em simulação"></picture></a>
 <a href="https://github.com/GustavoQ-Mateus/pulso-academia-unifor"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-academicos-dark.svg"><img src="img/card-academicos-light.svg" width="380" alt="Projetos acadêmicos em Android e web"></picture></a>
 
 Os agentes de IA ficam em [autoseguro-agent](https://github.com/GustavoQ-Mateus/autoseguro-agent) e [knowledge-agent-api](https://github.com/GustavoQ-Mateus/knowledge-agent-api), e o núcleo bancário em Go está em [bankcore](https://github.com/GustavoQ-Mateus/bankcore).
