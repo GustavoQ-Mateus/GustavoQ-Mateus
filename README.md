@@ -2,27 +2,31 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GustavoQ-Mateus/GustavoQ-Mateus/city/city-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/GustavoQ-Mateus/GustavoQ-Mateus/city/city-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GustavoQ-Mateus/GustavoQ-Mateus/city/city-dark.svg">
-  <img src="https://raw.githubusercontent.com/GustavoQ-Mateus/GustavoQ-Mateus/city/city-light.svg" width="842" alt="Gustavo Queiroz Mateus, desenvolvedor full stack. Python, C# e TypeScript, com AWS e agentes de IA. O gráfico mostra as contribuições do ano no GitHub como uma cidade.">
+  <img src="https://raw.githubusercontent.com/GustavoQ-Mateus/GustavoQ-Mateus/city/city-light.svg" width="842" alt="Gustavo Queiroz Mateus, desenvolvedor full stack. Python, C# e TypeScript, com AWS e agentes de IA. O gráfico mostra as contribuições do ano no GitHub como uma cidade, com os commits em squash em roxo.">
 </picture>
 
 ## Sobre mim
 
-Sou desenvolvedor full stack e trabalho do levantamento de requisitos ao deploy. No back-end uso Python com FastAPI, C# com .NET e Node.js com NestJS, e no front-end React com TypeScript. Também desenvolvo agentes de IA com LLMs, RAG e automações, e levo projetos para a AWS com Terraform, Docker e CI/CD.
+Sou desenvolvedor full stack e hoje atuo no desenvolvimento de sistemas web e de automações com IA. No back-end trabalho com Python e C#, criando APIs REST com FastAPI e .NET, e no front-end desenvolvo as interfaces em React com TypeScript. Também cuido da modelagem do banco de dados, dos testes e do deploy.
 
-Nos projetos públicos aplico os padrões que o mercado usa, com specs, decisões de arquitetura registradas, testes e CI. Go entra como estudo, e Kotlin nos projetos acadêmicos.
+Na parte de IA, desenvolvo agentes com LLMs e RAG para atendimento, consulta a bases de conhecimento e automação de tarefas repetitivas.
 
-Curso Análise e Desenvolvimento de Sistemas na UNIFOR e estou aberto a oportunidades remotas.
+Nos meus projetos pessoais, desenvolvo aplicações de visão computacional, simulação, agentes de IA e integração entre celular e computador. Neles também trabalho com Node.js, Go, PostgreSQL, RabbitMQ, Docker, AWS e Terraform.
+
+Também atuo em projetos acadêmicos no curso de Análise e Desenvolvimento de Sistemas da UNIFOR, com aplicativos Android em Kotlin e sistemas web em Python e TypeScript.
 
 [LinkedIn](https://www.linkedin.com/in/gustavo-queiroz-mateus-935255283/) · [gustavoqueirozunifor@edu.unifor.br](mailto:gustavoqueirozunifor@edu.unifor.br)
 
 <details>
 <summary>In English</summary>
 
-I'm a full stack developer, working from requirements to deployment. On the back end I use Python with FastAPI, C# with .NET and Node.js with NestJS, and on the front end React with TypeScript. I also build AI agents with LLMs, RAG and automations, and take projects to AWS with Terraform, Docker and CI/CD.
+I'm a full stack developer, currently building web systems and AI automations. On the back end I work with Python and C#, creating REST APIs with FastAPI and .NET, and on the front end I build interfaces in React with TypeScript. I also take care of database modeling, testing and deployment.
 
-In my public projects I apply industry standards, with specs, recorded architecture decisions, tests and CI. Go is something I'm studying, and Kotlin comes from college projects.
+On the AI side, I build agents with LLMs and RAG for customer service, knowledge base search and the automation of repetitive tasks.
 
-I'm pursuing a degree in Systems Analysis and Development at UNIFOR and I'm open to remote opportunities.
+In my personal projects, I build computer vision, simulation, AI agent and phone-to-computer integration applications. In them I also work with Node.js, Go, PostgreSQL, RabbitMQ, Docker, AWS and Terraform.
+
+I also work on college projects in the Systems Analysis and Development program at UNIFOR, with Android apps in Kotlin and web systems in Python and TypeScript.
 
 </details>
 
@@ -37,7 +41,7 @@ I'm pursuing a degree in Systems Analysis and Development at UNIFOR and I'm open
 <a href="https://github.com/GustavoQ-Mateus/argos"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-argos-dark.svg"><img src="img/card-argos-light.svg" width="278" alt="Argos, busca de veículos em vídeo a partir de uma frase, em simulação"></picture></a>
 <a href="https://github.com/GustavoQ-Mateus/pulso-academia-unifor"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-academicos-dark.svg"><img src="img/card-academicos-light.svg" width="278" alt="Projetos acadêmicos em Android e web"></picture></a>
 
-Os agentes de IA ficam em [autoseguro-agent](https://github.com/GustavoQ-Mateus/autoseguro-agent) e [knowledge-agent-api](https://github.com/GustavoQ-Mateus/knowledge-agent-api), e o núcleo bancário em Go está em [bankcore](https://github.com/GustavoQ-Mateus/bankcore).
+Os agentes de IA ficam em [autoseguro-agent](https://github.com/GustavoQ-Mateus/autoseguro-agent) e [knowledge-agent-api](https://github.com/GustavoQ-Mateus/knowledge-agent-api).
 
 ## Tecnologias
 
